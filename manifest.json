@@ -1,0 +1,16 @@
+{
+  "name": "CS 面试刷题 · HKBU ISA",
+  "short_name": "刷题",
+  "description": "HKBU 计算机科学（ISA）面试题库：174 道中英对照选择题，选完即看解析。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e131a",
+  "theme_color": "#0e131a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
